@@ -1,101 +1,184 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Adem | Software Engineer</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adem Çabuk, yazılım mühendisliği öğrencisi</title>
+<meta name="description" content="Gümüşhane Üniversitesi Yazılım Mühendisliği 3. sınıf öğrencisi Adem Çabuk'un projeleri. C#, SQL Server ve bir bilgi yarışması: KültüRo.">
+<meta property="og:title" content="Adem Çabuk">
+<meta property="og:description" content="C# ve SQL Server ile çalışan bir yazılım mühendisliği öğrencisinin projeleri.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <nav>
-            <div class="logo">Adem</div>
-            <ul class="nav-links">
-                <li><a href="#about">Hakkımda</a></li>
-                <li><a href="#skills">Yetenekler</a></li>
-                <li><a href="#projects">Projeler</a></li>
-                <li><a href="#contact">İletişim</a></li>
-            </ul>
-            <div class="hamburger">
-                <div class="line"></div>
-                <div class="line"></div>
-                <div class="line"></div>
-            </div>
-        </nav>
-    </header>
+<a class="skip" href="#icerik">İçeriğe geç</a>
 
-    <main>
-        <section id="hero">
-            <h1>Merhaba, Ben Adem</h1>
-            <p>Yazılım Mühendisliği öğrencisi, Backend Geliştirici ve Yapay Zeka Eğitmeni.</p>
-            <a href="#projects" class="btn">Projelerimi Gör</a>
-        </section>
+<header class="top">
+  <a class="top-name" href="#icerik">Adem Çabuk</a>
+  <nav aria-label="Sayfa bölümleri">
+    <a href="#projeler">Projeler</a>
+    <a href="#okul-disi">Okul dışı</a>
+    <a href="#iletisim">İletişim</a>
+  </nav>
+</header>
 
-        <section id="about">
-            <h2>Hakkımda</h2>
-            <p>Gümüşhane Üniversitesi'nde Yazılım Mühendisliği 3. sınıf öğrencisiyim. Gümüşhane Gençlik Merkezi'nde Yapay Zeka Eğitmeni olarak görev yapıyor ve üniversitenin Strateji Geliştirme Daire Başkanlığı'nda yarı zamanlı çalışıyorum. Özellikle savunma sanayii, otonom sistemler ve backend mimarileri (C#, C++, SQL) üzerine kendimi geliştiriyorum.</p>
-        </section>
+<main id="icerik">
 
-        <section id="skills">
-            <h2>Yetenekler</h2>
-            <div class="skills-container">
-                <span class="skill-tag">C# & C++</span>
-                <span class="skill-tag">SQL Server & MySQL</span>
-                <span class="skill-tag">ADO.NET</span>
-                <span class="skill-tag">JavaScript & p5.js</span>
-                <span class="skill-tag">HTML & CSS</span>
-                <span class="skill-tag">OOP & Design Patterns</span>
-                <span class="skill-tag">NUnit & AAA Pattern</span>
-            </div>
-        </section>
+  <section class="hero">
+    <div class="intro">
+      <h1>Merhaba, ben Adem</h1>
+      <p class="lead">Gümüşhane Üniversitesi'nde Yazılım Mühendisliği 3. sınıf öğrencisiyim, Elektrik-Elektronik Mühendisliği'nde de çift anadal yapıyorum.</p>
+      <p>En çok C# ve SQL Server ile çalışıyorum. Şu sıralar katmanlı mimari öğreniyorum, sırada Web API var.</p>
+      <p class="links">
+        <a class="button" href="https://github.com/ademcabuk">GitHub</a>
+        <a href="https://www.linkedin.com/in/ademcbk">LinkedIn</a>
+        <a href="mailto:ademcbkk61@gmail.com">E-posta</a>
+      </p>
+    </div>
 
-        <section id="projects">
-            <h2>Projeler</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <h3>Ay Parçası HYBS (Hastane Yönetim Bilgi Sistemi)</h3>
-                    <p>Hasta, doktor ve sekreter rollerini barındıran, ADO.NET ve MS SQL Server altyapısıyla geliştirilmiş, veri güvenliği (SQL Injection koruması) yüksek modern hastane otomasyon sistemi.</p>
-                    <p class="tech-stack">Teknolojiler: C#, ADO.NET, MS SQL Server</p>
-                    <a href="https://github.com/ademcabuk/Ay-Parcasi-HYBS" target="_blank" class="project-link">GitHub Linki</a>
-                </div>
+    <div class="demo" id="demo">
+      <div class="demo-head">
+        <h2>Hedefi sürükle, füzeyi program seçsin</h2>
+        <p>AirDefense projemdeki seçim kuralının tarayıcıda çalışan hâli: menzili yeten ve stokta olan füzelerden en ucuzu.</p>
+      </div>
 
-                <div class="project-card">
-                    <h3>Hava Savunma Sistemi Kontrol Yazılımı</h3>
-                    <p>Teknofest yarışması için KOMANDARA TEAM ile birlikte geliştirdiğimiz, otonom sistemlere yönelik hava savunma arayüzü ve veritabanı entegrasyonu.</p>
-                    <p class="tech-stack">Teknolojiler: C#, SQL, OOP</p>
-                    <a href="https://github.com/ademcabuk" target="_blank" class="project-link">GitHub Linki</a>
-                </div>
+      <svg id="chart" viewBox="0 0 640 600" role="img" aria-label="Füze menzillerini ve hedefin konumunu gösteren harita">
+        <rect class="deep" width="640" height="600"/>
+        <path class="shallow" d="M0 300C70 318 118 372 150 430S222 548 236 600H0Z"/>
+        <path class="land" d="M0 392C40 398 66 428 84 470S122 556 128 600H0Z"/>
+        <g id="arcs"></g>
+        <line id="sight" class="sight" x1="40" y1="560" x2="40" y2="560"/>
+        <circle class="base" cx="40" cy="560" r="7"/>
+        <g id="target" class="target">
+          <circle class="hit" r="34"/>
+          <circle class="ring" r="13"/>
+          <path d="M-21 0H-7M7 0H21M0-21V-7M0 7V21"/>
+        </g>
+        <text id="target-label" class="target-label"></text>
+      </svg>
 
-                <div class="project-card">
-                    <h3>Student Manager (Öğrenci Yönetim Sistemi)</h3>
-                    <p>Öğrenci kayıt operasyonlarının yönetildiği, NUnit çerçevesi ve AAA pattern kullanılarak birim testleri (unit test) yazılmış backend odaklı sistem.</p>
-                    <p class="tech-stack">Teknolojiler: C#, NUnit, SQL Server</p>
-                    <a href="https://github.com/ademcabuk" target="_blank" class="project-link">GitHub Linki</a>
-                </div>
+      <div class="control">
+        <label for="distance">Hedefin mesafesi</label>
+        <output id="distance-out" for="distance">62 km</output>
+        <input id="distance" type="range" min="1" max="170" value="62">
+      </div>
 
-                <div class="project-card">
-                    <h3>İnteraktif Grafik Animasyonları</h3>
-                    <p>Web üzerinde dinamik çizimler, animasyon döngüleri ve kullanıcı etkileşimli canvas tasarımları barındıran front-end projesi.</p>
-                    <p class="tech-stack">Teknolojiler: JavaScript, p5.js, HTML/CSS</p>
-                    <a href="https://github.com/ademcabuk" target="_blank" class="project-link">Canlı Proje</a>
-                </div>
-            </div>
-        </section>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Füze</th><th scope="col">Menzil</th><th scope="col">Stok</th><th scope="col">Maliyet</th><th scope="col">Durum</th></tr></thead>
+          <tbody id="rows">
+            <tr><th scope="row">HİSAR-A+</th><td>15 km</td><td>10</td><td>314 mn</td><td></td></tr>
+            <tr><th scope="row">HİSAR-O+</th><td>40 km</td><td>8</td><td>241 mn</td><td></td></tr>
+            <tr><th scope="row">SİPER Blok-1</th><td>100 km</td><td>4</td><td>4 mn</td><td></td></tr>
+            <tr><th scope="row">SİPER Blok-2</th><td>150 km</td><td>2</td><td>400 mn</td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
 
-        <section id="contact">
-            <h2>İletişim</h2>
-            <p>Projelerim veya işbirlikleri için benimle iletişime geçebilirsiniz.</p>
-            <div class="contact-links">
-                <a href="mailto:ademcbkk61@gmail.com">Email Gönder</a>
-                <a href="https://github.com/ademcabuk" target="_blank">GitHub Profilim</a>
-            </div>
-        </section>
-    </main>
+      <div class="actions">
+        <button id="fire" class="button" type="button">Hedefi imha et</button>
+        <button id="reset" class="plain" type="button">Stoku sıfırla</button>
+        <p id="log" role="status"></p>
+      </div>
 
-    <footer>
-        <p>&copy; 2026 Adem. Tüm hakları saklıdır.</p>
-    </footer>
+      <details>
+        <summary>Çalışan SQL sorgusu</summary>
+<pre><code>SELECT TOP 1 FUZE_ISIM
+FROM DB_Fuze
+WHERE FUZE_MENZIL &gt;= <b id="sql-distance">62</b> AND FUZE_STOK &gt; 0
+ORDER BY FUZE_MALIYET ASC;</code></pre>
+        <p>Programda bu sorgu <code>EnUygunFuze</code> adlı stored procedure'ün içinde ve seçilen füzenin stoğunu da bir azaltıyor. Tablodaki sayılar projenin örnek verileri, gerçek değerler değil.</p>
+      </details>
+    </div>
+  </section>
 
-    <script src="script.js"></script>
+  <section id="projeler" class="projects">
+    <h2>Projelerim</h2>
+    <p class="section-note">Hangi kısmı benim yaptığımı ve yapay zekânın nerede yardım ettiğini projelerin yanına yazdım.</p>
+
+    <article class="project featured">
+      <div>
+        <h3>KültüRo</h3>
+        <p>Reklamsız ve üyeliksiz bilgi yarışması. Tek başına oynanıyor ya da aynı telefonda ekranı ikiye bölüp düello yapılıyor. 1000'den fazla soru var, internetsiz de çalışıyor.</p>
+        <p class="tech">JavaScript, HTML, CSS</p>
+        <p class="links"><a class="button" href="https://kulturo.app">Oyunu aç</a> <a href="https://github.com/ademcabuk/kulturo">Kodu gör</a></p>
+      </div>
+      <dl>
+        <div><dt>Benim yaptığım</dt><dd>Fikir ve oyun tasarımı</dd></div>
+        <div><dt>Yapay zekâ ile</dt><dd>Kod ve sorular</dd></div>
+      </dl>
+    </article>
+
+    <article class="project">
+      <div>
+        <h3>Ay Parçası HYBS</h3>
+        <p>Hastane yönetim sistemi. Hasta randevu alıyor, doktor randevularını görüyor, sekreter ikisini de yönetiyor. Her rolün ayrı girişi ve ekranı var, arkada 6 tablolu bir veritabanı çalışıyor.</p>
+        <p class="tech">C#, Windows Forms, SQL Server</p>
+        <p class="links"><a href="https://github.com/ademcabuk/Ay-Parcasi-HYBS">Kodu gör</a></p>
+      </div>
+      <dl>
+        <div><dt>Benim yaptığım</dt><dd>Veritabanı ve kod</dd></div>
+        <div><dt>Yapay zekâ ile</dt><dd>Ekran tasarımı ve düzeltmeler</dd></div>
+      </dl>
+    </article>
+
+    <article class="project">
+      <div>
+        <h3>AirDefense</h3>
+        <p>Hedefin mesafesine göre menzili yeten en ucuz füzeyi seçen hava savunma programı. Seçimi SQL Server'daki bir stored procedure yapıyor.</p>
+        <p class="tech">C#, Windows Forms, SQL Server</p>
+        <p class="links"><a href="#demo">Yukarıda dene</a> <a href="https://github.com/ademcabuk/AirDefense-Management-System">Kodu gör</a></p>
+      </div>
+    </article>
+
+    <article class="project">
+      <div>
+        <h3>RoomMates API</h3>
+        <p>Öğrencilerin birlikte video izlediği, çalıştığı ve mülakat denediği odalar için bir REST API. Dört kişilik ders projesi.</p>
+        <p class="tech">Java, Spring Boot, MySQL</p>
+        <p class="links"><a href="https://github.com/ademcabuk/roommates-api">Kodu gör</a></p>
+      </div>
+      <dl>
+        <div><dt>Benim yaptığım</dt><dd>Hata yönetimi, çalışma oturumları, Postman testlerinin birleştirilmesi</dd></div>
+        <div><dt>Yapay zekâ ile</dt><dd>Ekipçe yazdığımız kodun çoğu</dd></div>
+      </dl>
+    </article>
+
+    <article class="project">
+      <div>
+        <h3>CosmoFilter</h3>
+        <p>Uzay araçlarından gelen verideki kozmik ışın kaynaklı bozulmaları bulup düzelten program. TUA Astro Hackathon'da Gümüşhane il birincisi olduk ve finale kaldık.</p>
+        <p class="tech">Python, Streamlit</p>
+        <p class="links"><a href="https://github.com/ademcabuk/TUA-CosmoFilter-Hackathon">Kodu gör</a></p>
+      </div>
+      <dl>
+        <div><dt>Benim yaptığım</dt><dd>Gereksinim dokümanı</dd></div>
+      </dl>
+    </article>
+  </section>
+
+  <section id="okul-disi" class="outside">
+    <h2>Okul dışında</h2>
+    <ul>
+      <li><strong>Aybars takımının kaptanıyım.</strong> TEKNOFEST Su Altı Roket Yarışması'na hazırlanıyoruz.</li>
+      <li><strong>3D tasarım dersi veriyorum.</strong> Deneyap Teknoloji Atölyesi'nde Fusion 360 anlatıyorum.</li>
+      <li><strong>Savunma Sanayii 401 Eğitim Programı'na</strong> devam ediyorum.</li>
+    </ul>
+  </section>
+
+  <section id="iletisim" class="contact">
+    <h2>Bana yaz</h2>
+    <p class="mail"><a href="mailto:ademcbkk61@gmail.com">ademcbkk61@gmail.com</a></p>
+    <p class="links"><a href="https://www.linkedin.com/in/ademcbk">LinkedIn</a> <a href="https://github.com/ademcabuk">GitHub</a></p>
+  </section>
+</main>
+
+<script src="script.js"></script>
 </body>
 </html>
